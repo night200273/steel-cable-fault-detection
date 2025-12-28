@@ -241,36 +241,9 @@ With only 9 cable samples, traditional train-test split would be unreliable. Lea
 
 ---
 
-## ⚠️ Important Notes | 重要提醒
-
-1. **Small Dataset:** This model is trained on only 9 samples. For production use, collect more data to improve reliability.
-
-   **小資料集：** 此模型僅用 9 個樣本訓練。實際應用時，應收集更多資料以提高可靠性。
-
-2. **False Negatives:** The model has 1 false negative (faulty cable classified as normal). In safety-critical applications, consider additional verification methods.
-
-   **漏檢：** 模型有 1 個漏檢（故障鋼纜被判為正常）。在安全關鍵應用中，應考慮額外的驗證方法。
-
-3. **Feature Importance:** Focus on measuring `stable_temp` and `max_rate` accurately as they are the most important predictors.
-
-   **特徵重要性：** 應著重準確測量 `stable_temp` 和 `max_rate`，因為它們是最重要的預測因子。
-
----
 
 ## 📧 Contact | 聯絡方式
 
 For questions or issues, please open an issue on GitHub.
 
 如有問題，請在 GitHub 上開啟 issue。
-
----
-
-## 📄 License | 授權
-
-This project is provided as-is for research and educational purposes.
-
-此專案按原樣提供，用於研究和教育目的。
-
----
-
-**Generated with Claude Code** 🤖
